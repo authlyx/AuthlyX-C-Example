@@ -340,7 +340,7 @@ int main(void)
     }
 #endif
     interactive = AX_IS_TERMINAL();
-    app = authlyx_create("test_09f6d82a741beb5078fbb11b49c178b3e03ec556a5d130fc", "1.0.0", NULL, &error);
+    app = authlyx_create("", "1.0.0", NULL, &error);
     if (!app) {
         printf("%s\n", error.message);
         authlyx_result_free(&error);
